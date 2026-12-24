@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Как нельзя называть цену за свою работу · Сергей Дементьев</title>
+  <meta name="author" content="Сергей Дементьев">
+  <meta name="description" content="5 причин, по которым вы сами снижаете цену и предлагаете клиенту скидку, о которой он вас даже не просил.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Как нельзя называть цену за свою работу">
+  <meta property="og:description" content="5 причин, по которым вы сами снижаете цену и предлагаете клиенту скидку, о которой он вас даже не просил.">
+  <meta property="og:image:alt" content="Как нельзя называть цену за свою работу · Сергей Дементьев">
+  <meta property="og:image" content="img/cover.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Как нельзя называть цену за свою работу">
+  <meta name="twitter:description" content="5 причин, по которым вы сами снижаете цену и предлагаете клиенту скидку, о которой он вас даже не просил.">
+  <meta name="twitter:image" content="img/cover.webp">
+  <meta name="twitter:image:alt" content="Как нельзя называть цену за свою работу · Сергей Дементьев">
+  <meta name="theme-color" content="#1F6B66">
+  <link rel="icon" type="image/webp" sizes="96x96" href="img/favicon.webp">
+  <style>
+    /* ===== ПАЛИТРА «Спокойная уверенность»: светлая тема ===== */
+    :root{
+      --bg:#F6F5F1;
+      --surface:#FFFFFF;
+      --surface2:#ECEFEB;
+      --border:#DFE2DC;
+      --text:#1E2326;
+      --muted:#5E676B;
+      --accent:#1F6B66;
+      --accent-ink:#FFFFFF;
+      --accent-soft:rgba(31,107,102,.10);
+      --good:#2E7D5B;
+      --bad:#B3534E;
+      --shadow:0 18px 50px rgba(30,35,38,.06);
+    }
+    /* ===== Тёмная тема ===== */
+    html[data-theme="dark"]{
+      --bg:#0F1515;--surface:#162020;--surface2:#1C2828;--border:#283636;
+      --text:#E7EDEC;--muted:#98A6A5;--accent:#6CC2B9;--accent-ink:#0F1515;
+      --accent-soft:rgba(108,194,185,.13);--good:#6BC79A;--bad:#E58A85;
+      --shadow:0 18px 50px rgba(0,0,0,.28);
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+    a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+    strong{font-weight:800}
+    em{font-style:italic;font-weight:500}
+    img{max-width:100%;display:block}
+    .progress{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:100}
+
+    header.site{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px)}
+    .head{max-width:960px;min-height:68px;margin:auto;padding:9px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .site-author{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text);min-width:0;border-radius:8px}
+    .site-author img{width:46px;height:46px;flex:none;border-radius:50%;object-fit:cover;background:var(--surface2);box-shadow:0 0 0 1px var(--border)}
+    .site-identity{display:grid;gap:2px;line-height:1.2}
+    .site-name{font-size:17px;font-weight:800;letter-spacing:-.3px}
+    .site-role{color:var(--accent);font-size:13px;font-weight:600;white-space:nowrap}
+    .actions{display:flex;align-items:center;gap:8px;flex:none}
+    #themeBtn{display:grid;place-items:center;width:38px;padding:0;line-height:1;font-size:16px}
+    .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+    .btn:hover{border-color:var(--accent)}
+
+    main{max-width:960px;margin:0 auto;padding:0 24px 80px}
+    article{max-width:780px;margin:0 auto}
+
+    .hero{padding:60px 0 36px;border-bottom:1px solid var(--border);max-width:860px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:6px 12px;font-size:11px;letter-spacing:1.1px;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(32px,5.6vw,56px);letter-spacing:-1.8px;line-height:1.08;margin:18px 0 18px;font-weight:900}
+    .lead{font-size:clamp(17px,2.2vw,21px);line-height:1.55;color:var(--muted);font-style:italic;font-weight:500;margin:0}
+    .author-chip{display:flex;align-items:center;gap:12px;margin-top:26px}
+    .author-chip .ava{width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:900;overflow:hidden}
+    .author-chip .ava img{width:100%;height:100%;object-fit:cover}
+    .author-chip b{display:block;font-size:14px}.author-chip span{font-size:12.5px;color:var(--muted)}
+
+    .intro{margin:34px 0 0}
+    .intro p{font-size:18px;line-height:1.65}
+    .promise{display:grid;grid-template-columns:1.3fr .9fr;gap:14px;margin:26px 0 0}
+    .card{padding:22px 24px;border:1px solid var(--border);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}
+    .card.accent{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+    .card .label{font-size:10.5px;text-transform:uppercase;letter-spacing:1.1px;font-weight:900;opacity:.75;margin-bottom:10px}
+    .card ul{margin:0;padding-left:18px}.card li{margin:6px 0;font-weight:600;font-size:15px}
+    .card p{margin:0;font-weight:600;font-size:15px;line-height:1.55}
+
+    .toc{margin:34px 0 52px;padding:20px 22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+    .toc h2{margin:0 0 12px;font-size:17px;letter-spacing:-.3px}
+    .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+    .toc a{font-size:13.5px;color:var(--muted);text-decoration:none;font-weight:600}.toc a:hover{color:var(--accent)}
+
+    section{margin:0 0 64px}
+    .kicker{color:var(--accent);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px;margin-bottom:8px}
+    h2{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-1.2px;margin:0 0 22px;font-weight:900}
+    h3{font-size:21px;line-height:1.3;letter-spacing:-.4px;margin:32px 0 12px;font-weight:800}
+    p{margin:0 0 16px}
+    .big{font-size:20px;line-height:1.58;font-weight:600}
+    ul,ol{padding-left:22px;margin:12px 0 20px}li{margin:7px 0;padding-left:3px}
+
+    .callout{margin:24px 0;padding:20px 22px;border-radius:16px;background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent)}
+    .callout .cap{font-size:10.5px;font-weight:900;color:var(--accent);letter-spacing:1.1px;text-transform:uppercase;margin-bottom:6px}
+    .callout p:last-child{margin-bottom:0}
+    .callout h3{margin-top:0}
+
+    blockquote{margin:28px 0;padding:24px 26px;border-radius:20px;background:var(--accent);color:var(--accent-ink);font-size:clamp(19px,2.6vw,24px);line-height:1.42;font-weight:800;letter-spacing:-.3px}
+    blockquote p{margin:0}
+    blockquote strong{font-weight:800}
+
+    .chain{display:grid;gap:0;margin:24px 0}
+    .link{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 18px;border:1px solid var(--border);border-radius:16px;background:var(--surface)}
+    .link .n{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font-weight:900}
+    .link b{display:block;margin-bottom:2px}.link span{color:var(--muted);font-size:14.5px}
+    .down{justify-self:center;width:2px;height:22px;background:var(--accent);opacity:.45}
+    .link.final{border-color:var(--accent);background:var(--accent-soft)}
+
+    .steps{display:grid;gap:14px;margin:24px 0}
+    .steps>.step{border:1px solid var(--border);border-radius:18px;background:var(--surface);overflow:hidden;box-shadow:var(--shadow)}
+    .step-body{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 20px}
+    .step .n{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:900}
+    .step h3{margin:4px 0 8px;font-size:18px}
+    .step p,.step li{font-size:15px}.step p:last-child{margin-bottom:0}
+
+    .story{margin:22px 0;padding:22px 24px;border-radius:18px;border:1px solid var(--border);background:var(--surface)}
+    .story dl{margin:0;display:grid;gap:10px}
+    .story dt{font-size:10.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}
+    .story dd{margin:0;font-size:15px}
+
+    .go{display:inline-flex;align-items:center;gap:8px;margin:4px 0 18px;padding:11px 18px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);font-weight:800;font-size:14px;text-decoration:none}
+    .go:hover{background:var(--accent-soft)}
+
+    .author{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start;padding:22px;border-radius:20px;border:1px solid var(--border);background:var(--surface);margin:20px 0 0}
+    .author .photo{width:120px;height:120px;border-radius:18px;background:var(--accent-soft);overflow:hidden;display:grid;place-items:center;color:var(--accent);font-weight:900;font-size:34px}
+    .author .photo img{width:100%;height:100%;object-fit:cover}
+    .author ul{margin:8px 0 16px}
+    .author p:last-child{margin-bottom:0}
+
+    .cta{margin:24px 0 0;padding:30px 28px;border-radius:24px;background:var(--accent);color:var(--accent-ink)}
+    .cta h2{color:var(--accent-ink);margin-bottom:14px}
+    .cta p{font-size:16px}
+    .cta ul{margin:10px 0 22px}
+    .cta a{color:var(--accent-ink)}
+    .cta .button{display:inline-block;background:var(--accent-ink);color:var(--accent);font-weight:900;font-size:15px;text-decoration:none;padding:15px 26px;border-radius:999px;margin:6px 0 4px}
+    .cta .alt{display:block;margin-top:14px;font-size:14px;opacity:.9}
+    .after{margin-top:26px;padding:20px 22px;border-radius:16px;border:1px solid var(--border);background:var(--surface)}
+    .after p:last-child{margin-bottom:0}
+
+    footer{max-width:780px;margin:0 auto;padding-top:28px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+
+    @media(max-width:720px){
+      .head,main{padding-left:16px;padding-right:16px}
+      .hero{padding-top:40px}h1{letter-spacing:-1.1px}
+      .promise,.toc-grid{grid-template-columns:1fr}
+      .author{grid-template-columns:1fr}.author .photo{width:96px;height:96px}
+      section{margin-bottom:52px}.big{font-size:18px}
+      .cta{padding:24px 20px}
+    }
+  
+    :root{--deep:#2A3336;--reveal:#D5E7E3;--fig:#C9CFCB}
+    html[data-theme="dark"]{--deep:#050A0A;--reveal:#A9D9D2;--fig:#3A4A49}
+    @media (prefers-color-scheme:dark){html:not([data-theme]){color-scheme:dark}}
+
+    /* Общая рамка для схем */
+    .viz{margin:24px 0 28px;padding:22px 22px 18px;border-radius:20px;border:1px solid var(--border);background:var(--surface);box-shadow:var(--shadow)}
+    .viz .cap{font-size:10.5px;font-weight:900;letter-spacing:1.1px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+    .viz .note{font-size:13px;color:var(--muted);margin:12px 0 0}
+    .viz svg{width:100%;height:auto;display:block;overflow:visible}
+
+    /* Полоски: сколько стоит работа и сколько назвали */
+    .bars{display:grid;gap:10px;margin:14px 0 4px}
+    .bar{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;font-size:13.5px;font-weight:600;color:var(--muted)}
+    .bar i{display:block;height:14px;border-radius:999px;background:var(--accent)}
+    .bar i.low{background:var(--bad);opacity:.8}
+    .wave{color:var(--bad)}
+
+    /* Айсберг: чувство под водой, объяснение над водой */
+    .berg{position:relative;border-radius:16px;border:1px solid var(--border)}
+    .berg .top{border-radius:16px 16px 0 0}.berg .bottom{border-radius:0 0 15px 15px}
+    .berg .top,.berg .bottom{padding:20px 20px 20px 64px;position:relative}
+    .berg .top{background:var(--surface)}
+    .berg .bottom{background:var(--deep);color:#E9EFEE}
+    .berg .line{z-index:3;height:0;border-top:2px dashed var(--accent);position:relative}
+    .berg .line span{position:absolute;right:14px;top:-12px;background:var(--surface);color:var(--accent);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:1px solid var(--accent)}
+    .berg .num{position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:900;background:var(--accent);color:var(--accent-ink)}
+    .berg .bottom .num{background:#E9EFEE;color:var(--deep)}
+    .berg .zone{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:900;letter-spacing:1px;text-transform:uppercase;padding:7px 14px;border-radius:999px;background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);white-space:nowrap}
+    .berg .bottom .zone{background:rgba(143,211,201,.14);color:#8FD3C9;border-color:#8FD3C9}
+    .berg .top,.berg .bottom{padding-right:230px}
+    @media(max-width:720px){.berg .top,.berg .bottom{padding-right:20px}.berg .zone{position:static;transform:none;display:inline-block;margin-bottom:8px}}
+    .berg .lbl{font-size:10.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;opacity:.7}
+    .berg .what{font-size:17px;font-weight:800;margin-top:2px}
+    .berg .sub{font-size:13.5px;opacity:.8;margin-top:2px}
+    .berg .up{position:absolute;left:33px;top:-26px;width:2px;height:52px;background:var(--accent);z-index:2}
+    .berg .up::before{content:"";position:absolute;left:-5px;top:-2px;border:6px solid transparent;border-bottom:8px solid var(--accent);border-top:0}
+
+    /* Две колонки сравнения */
+    .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .side{padding:18px;border-radius:16px;border:1px solid var(--border);background:var(--bg)}
+    .side h4{margin:0 0 12px;font-size:16px;font-weight:900}
+    .side .lbl{font-size:10.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:10px 0 6px}
+    .meter{height:12px;border-radius:999px;background:var(--surface2);overflow:hidden}
+    .meter i{display:block;height:100%;background:var(--accent);border-radius:999px}
+    .chips{display:flex;flex-wrap:wrap;gap:6px}
+    .chip{font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+    .chip.ghost{background:var(--surface2);color:var(--muted)}
+    .res{margin-top:14px;padding:10px 12px;border-radius:12px;font-weight:800;font-size:14px}
+    .res.good{background:color-mix(in srgb,var(--good) 14%,transparent);color:var(--good)}
+    .res.bad{background:color-mix(in srgb,var(--bad) 13%,transparent);color:var(--bad)}
+
+    /* Поток: знания → фильтр → итог */
+    .flow{display:grid;gap:0;justify-items:stretch}
+    .flow .node{padding:10px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--border);font-size:14px;font-weight:700;text-align:center}
+    .flow .node.prog{background:var(--deep);color:#E9EFEE;border-color:var(--deep)}
+    .flow .node.calm{background:var(--accent-soft);border-color:var(--accent);color:var(--text)}
+    .flow .arr{justify-self:center;color:var(--muted);font-size:16px;line-height:22px}
+
+    /* Замкнутый круг */
+    .loop{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+    .loop .node{padding:9px 13px;border-radius:12px;border:1px solid var(--border);background:var(--bg);font-size:13.5px;font-weight:700}
+    .loop .node.hot{border-color:var(--bad);color:var(--bad)}
+    .loop .arr{color:var(--accent);font-weight:900}
+    .loop .back{flex-basis:100%;font-size:13px;font-weight:700;color:var(--accent)}
+
+    /* Цифры кейса */
+    .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+    .stat{padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--border)}
+    .stat b{display:block;font-size:clamp(24px,3.6vw,34px);font-weight:900;letter-spacing:-1px;color:var(--accent);line-height:1.1}
+    .stat span{font-size:13px;color:var(--muted);font-weight:600}
+
+    /* Анимация: вопросы психолога открывают невидимую часть */
+    .scene .hidden{fill:var(--deep)}
+    .scene .shown{fill:var(--reveal)}
+    .scene .fig{fill:var(--fig)}
+    .scene .figp{fill:var(--accent)}
+    .scene .txt{font:800 14px Montserrat,sans-serif;opacity:0}
+    .scene .old{fill:#8E2F2A;animation:old 16s infinite}
+    .scene .new{fill:#14532F;animation:new 16s infinite}
+    .scene .good{fill:#C9E9D6;opacity:0;animation:good 16s infinite}
+    .scene .redo{opacity:0;animation:redo 16s infinite}
+    .scene .redo circle{fill:var(--good)}
+    .scene .redo text{font:900 18px Montserrat,sans-serif;fill:#fff}
+    .scene .lab{font:700 13px Montserrat,sans-serif;fill:var(--muted)}
+    .scene .step{font:800 15px Montserrat,sans-serif;opacity:0}
+    .scene .c1{fill:var(--accent);animation:c1 16s infinite}
+    .scene .c2{fill:var(--bad);animation:c2 16s infinite}
+    .scene .c3{fill:var(--good);animation:c3 16s infinite}
+    .scene .q circle{fill:var(--accent)}
+    .scene .q text{font:900 20px Montserrat,sans-serif;fill:var(--accent-ink)}
+    .scene .reveal{animation:reveal 16s infinite}
+    .scene .q{opacity:0;animation:fly 16s infinite}
+    .scene .q2{animation-delay:2s}.scene .q3{animation-delay:4s}.scene .q4{animation-delay:6s}
+    @keyframes reveal{
+      0%,7.5%{transform:translateY(22px)}
+      9%,20%{transform:translateY(50px)}
+      21.5%,32.5%{transform:translateY(80px)}
+      34%,45%{transform:translateY(110px)}
+      47%,94%{transform:translateY(150px)}
+      98%,100%{transform:translateY(22px)}
+    }
+    @keyframes fly{
+      0%{opacity:0;transform:translate(0,0)}
+      1.5%{opacity:1}
+      7.5%{opacity:1;transform:translate(-205px,8px)}
+      9%{opacity:0;transform:translate(-215px,8px) scale(.6)}
+      100%{opacity:0;transform:translate(0,0)}
+    }
+    @keyframes old{0%,47%{opacity:0}50%,63%{opacity:1}66%,100%{opacity:0}}
+    @keyframes new{0%,68%{opacity:0}71%,94%{opacity:1}97%,100%{opacity:0}}
+    @keyframes good{0%,65%{opacity:0}70%,94%{opacity:1}97%,100%{opacity:0}}
+    @keyframes redo{0%,62%{opacity:0;transform:rotate(0)}65%{opacity:1}70%{opacity:1;transform:rotate(-360deg)}73%,100%{opacity:0;transform:rotate(-360deg)}}
+    @keyframes c1{0%,1%{opacity:0}3%,44%{opacity:1}47%,100%{opacity:0}}
+    @keyframes c2{0%,47%{opacity:0}50%,63%{opacity:1}66%,100%{opacity:0}}
+    @keyframes c3{0%,68%{opacity:0}71%,94%{opacity:1}97%,100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){
+      .scene .reveal{animation:none;transform:translateY(150px)}
+      .scene .q,.scene .old,.scene .c1,.scene .c2,.scene .redo{animation:none;opacity:0}
+      .scene .new,.scene .good,.scene .c3{animation:none;opacity:1}
+    }
+
+    @media(max-width:720px){
+      .duo,.stats{grid-template-columns:1fr}
+      .bar{grid-template-columns:1fr;gap:4px}
+      .berg .top,.berg .bottom{padding-left:58px}
+    }
+    .after .go:last-child{margin-bottom:0}
+    .toc-list{list-style:none;margin:0;padding:0;counter-reset:none}
+    .toc-list li{margin:0;padding:0;border-top:1px solid var(--border)}
+    .toc-list li:first-child{border-top:0}
+    .toc-list a{display:grid;grid-template-columns:32px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:10px 4px;color:var(--text);text-decoration:none;font-size:15px;font-weight:700;border-radius:10px}
+    .toc-list a:hover{background:var(--accent-soft)}
+    .toc-list .tn{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:900}
+    .toc-list .ta{color:var(--accent);font-weight:900;opacity:.6}
+    .toc-list a:hover .ta{opacity:1}
+    .story .who{display:flex;align-items:center;gap:14px;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+    .story .who img{width:72px;height:72px;border-radius:18px;object-fit:cover;object-position:50% 20%}
+    .story .who b{display:block;font-size:16px}
+    .story .who span{font-size:13.5px;color:var(--muted);font-weight:600}
+    .author-chip .ava,.story .who img{flex:none}
+    #tocBtn{display:inline-flex;align-items:center;text-decoration:none}
+    h1,h2,h3{text-wrap:balance;overflow-wrap:break-word}
+    h3.kicker,h3.label{margin-top:0}
+    .card .label{font-size:12px;line-height:1.55;opacity:1}
+    .card p+p{margin-top:14px}
+    .step-body>*:last-child,.link>*:last-child,.side{min-width:0}
+    .step-body{grid-template-columns:38px minmax(0,1fr)}
+    .cta .button{text-align:center}
+    .story dd p:last-child{margin-bottom:10px}
+    .story dt,.kicker,.viz .cap{font-size:12px}
+    .side p,.step-body p,.story dd,.card p,.card li{font-size:16px}
+    .bar{grid-template-columns:155px minmax(0,1fr)}
+    .bars{margin-bottom:18px}
+    .questions{padding:0;list-style:none;counter-reset:qnum;margin:22px 0}
+    .questions li{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:baseline;gap:14px;counter-increment:qnum;padding:14px 0;border-top:1px solid var(--border);font-weight:650;line-height:1.6}
+    .questions li:last-child{border-bottom:1px solid var(--border)}
+    .questions li:before{content:counter(qnum);text-align:center;line-height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-weight:900}
+    .after{padding:0;border:none;background:none;color:var(--muted);font-size:14px}
+    .after a{font-weight:700}
+    .scene .lab{font-size:14px}
+    .scene .step{font-size:17px}
+    .step,.link,.cta,.viz,.story,.author,.go,.card{overflow-wrap:break-word}
+    a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+    @media(max-width:720px){
+      .hero{margin-bottom:0;padding:32px 0 24px}
+      .bar{grid-template-columns:1fr}
+      .head{min-height:62px;padding-block:9px;gap:10px}
+      .site-author{gap:9px}
+      .site-author img{width:42px;height:42px}
+      .site-name{font-size:16px}
+      .site-role{font-size:12.5px}
+      .intro p{font-size:17px}
+      .link{grid-template-columns:30px minmax(0,1fr);gap:10px;padding:14px}
+      .link .n,.step .n{height:30px;width:30px;font-size:15px}
+      .step-body{display:block;padding:18px}
+      .step-body .n{float:left;margin:1px 10px 6px 0}
+      .step-body h3{margin:0 0 16px;min-height:32px;line-height:1.45}
+      .viz,.card,.story,.author,.toc{padding:17px}
+      .viz.scene{padding:14px 8px}
+      .toc-list a{gap:9px}
+      .go,.cta .button{border-radius:18px;max-width:100%;text-align:center;padding:13px 15px}
+      .berg .zone{white-space:normal;font-size:10px}
+      .berg .top,.berg .bottom{padding:16px 14px 16px 55px}
+      .berg .num{left:11px}
+      .berg .up{left:26px}
+      .stat{display:flex;align-items:center;gap:14px;padding:14px}
+      .stat b{white-space:nowrap;min-width:45%;font-size:clamp(20px,5.5vw,25px)}
+      .stats{gap:7px}
+      .btn{padding:0 11px}.actions{gap:6px}
+      blockquote{padding:20px}
+      .step-body h3,.cta h2,.story .who b,.stat span,.card h3{hyphens:auto}
+      .scene .lab,.scene .step{font-size:18px}
+    }
+    @media(max-width:380px){
+      .btn{padding:0 9px;font-size:11px}
+      .story,.step-body,.cta,.card{padding:14px}
+      .stat{display:block}
+      .cta .button{font-size:14px}
+    }
+    @media(max-width:410px){
+      .head{gap:8px;padding-inline:14px}
+      .site-author{gap:8px}
+      .site-author img{width:40px;height:40px}
+      .site-name{font-size:15px}
+      .head #tocBtn{font-size:12px;padding-inline:9px;letter-spacing:-.2px}
+    }
+    @media(max-width:374px){
+      .head{padding-inline:12px}
+      .site-name{font-size:15.5px;line-height:1.14}
+      .site-name span{display:block}
+      .site-role{display:none}
+    }
+    @media(max-width:319px){
+      .head{padding-inline:8px;gap:5px}
+      .site-author{gap:6px}
+      .site-author img{width:34px;height:34px}
+      .head #tocBtn{font-size:11px;padding-inline:6px}
+      .site-name{font-size:14px}
+      .actions{gap:4px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
+    @media print{
+      html[data-theme]{--accent:#225c55;--text:#202020;--bg:white;--surface:white;--border:#ccc;--accent-ink:#111;--muted:#444}
+      .site,.progress,.toc,.scene{display:none}
+      main,article{max-width:none;padding:0}
+      .hero{margin:0;padding-top:0}
+      blockquote,.cta,.card.accent,.cta .button,.berg .bottom{background:white!important;color:#111!important;border:1px solid #bbb}
+      .step,.chain,.stats,.cta,.callout,.viz,blockquote,.author,.promise,.story,.questions{break-inside:avoid;box-shadow:none}
+      section{margin-bottom:24px}h1{font-size:32px}h2{font-size:24px}
+      h2,h3,.kicker,.story dt{break-after:avoid}
+    }
+
+    /* Сравнение двух цен за один и тот же проект */
+    .price-cut {
+      --cut-red:#a0362b; --cut-line:#cd6250; --cut-bg:#fff0eb;
+      --cut-stripe:#f5c2b5; --unit:var(--accent);
+      margin:20px 0 24px; padding:22px 24px 20px; border-radius:16px;
+      background:color-mix(in srgb,var(--accent) 4%,var(--surface));
+      border:1px solid color-mix(in srgb,var(--accent) 14%,var(--surface));
+      font-variant-numeric:tabular-nums; line-height:1.28; break-inside:avoid;
+    }
+    html[data-theme="dark"] .price-cut {
+      --cut-red:#ffad98; --cut-line:#e58a76; --cut-bg:#402925; --cut-stripe:#744238;
+    }
+    .pc-row {display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .pc-row span {font-size:16px;font-weight:600;letter-spacing:-.15px}
+    .pc-row b {font-weight:800;font-size:26px;letter-spacing:-.6px;white-space:nowrap;line-height:1.15}
+    .pc-strip {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-top:8px}
+    .pc-strip i {display:block;height:26px;background:var(--unit);border-radius:4px}
+    .pc-strip i:first-child{border-radius:7px 4px 4px 7px}
+    .pc-strip i:last-child{border-radius:4px 7px 7px 4px}
+    .pc-strip+.pc-row {margin-top:22px}
+    .pc-strip i.pc-saved {background:repeating-linear-gradient(-50deg,var(--cut-bg) 0 6px,var(--cut-stripe) 6px 9px);border:1.5px solid var(--cut-line);position:relative}
+    .pc-saved:after {content:"";position:absolute;top:100%;left:50%;height:17px;width:2px;transform:translateX(-50%);background:var(--cut-line)}
+    .pc-result {margin-top:16px;color:var(--cut-red);isolation:isolate;position:relative;padding:13px 0}
+    .pc-result:before {content:"";position:absolute;inset:0 -10px;background:var(--cut-bg);z-index:-1;border-radius:10px}
+    .pc-result span{font-weight:700;text-wrap:pretty}
+    .pc-result b{font-size:24px}
+    @media(max-width:720px){
+      .price-cut{padding:18px 16px 14px;margin:17px 0 19px;border-radius:13px}
+      .pc-row {gap:8px}
+      .pc-row span{font-size:14px}
+      .pc-row b {font-size:clamp(18px,5.1vw,22px);letter-spacing:-.4px}
+      .pc-strip{gap:4px;margin-top:8px}
+      .pc-strip i{height:21px}
+      .pc-strip+.pc-row{margin-top:18px}
+      .pc-result{padding:11px 0}
+      .pc-result:before{inset:0 -8px}
+    }
+    @media(max-width:380px){
+      .price-cut{padding:16px 12px 12px}
+      .pc-row span{font-size:13px}
+    }
+    @media print{.price-cut{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Разговор о цене. Все слова произносит специалист. */
+    .price-pause{
+      --pp-red:#a0362b;--pp-blush:#fff0eb;--pp-green:#165d58;--pp-soft:#e0efea;
+      margin:20px 0 24px;padding:20px 24px;border-radius:16px;
+      background:color-mix(in srgb,var(--accent) 4%,var(--surface));
+      border:1px solid color-mix(in srgb,var(--accent) 14%,var(--surface));
+      font-variant-numeric:tabular-nums;line-height:1.4;break-inside:avoid;
+    }
+    html[data-theme="dark"] .price-pause{
+      --pp-red:#ffad98;--pp-blush:#402925;--pp-green:#155e59;--pp-soft:#213c39;
+    }
+    .pp-person{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+    .pp-who{font-size:13px;font-weight:750;color:var(--accent);margin-right:3px}
+    .pp-bubble{
+      color:var(--text);background:var(--pp-soft);
+      max-width:90%;font-size:16px;padding:11px 17px;border-radius:16px 16px 4px 16px;
+      font-weight:500;line-height:1.5;text-wrap:pretty;
+    }
+    .pp-bubble strong{font-size:1.2em;line-height:1;letter-spacing:-.25px;white-space:nowrap;font-weight:800}
+    .pp-first{color:white;background:var(--pp-green)}
+    .pp-silence{display:flex;align-items:center;gap:10px;margin:12px 0 4px;color:var(--muted);font-size:15px;font-weight:650}
+    .pp-pause{display:grid;place-items:center;flex:none;width:34px;height:34px;background:var(--surface);border:1px solid var(--border);border-radius:50%}
+    .pp-silence:after{content:"";flex:1;border-top:1.5px dashed color-mix(in srgb,var(--muted) 42%,transparent);margin-left:5px}
+    .pp-last strong{color:var(--pp-red)}
+    .pp-total{
+      margin:18px -10px 0;padding:12px 10px;display:flex;justify-content:space-between;align-items:center;
+      gap:10px;border-radius:10px;background:var(--pp-blush);color:var(--pp-red);
+      font-size:16px;font-weight:700;line-height:1.28
+    }
+    .pp-total b{font-size:24px;letter-spacing:-.6px;font-weight:800;white-space:nowrap}
+    @media(max-width:720px){
+      .price-pause{padding:13px 15px 14px;margin:17px 0 19px;border-radius:13px}
+      .pp-bubble{font-size:15px;padding:10px 13px;max-width:92%}
+      .pp-silence{font-size:14px;gap:8px;margin:13px 0 1px}
+      .pp-pause{width:29px;height:29px}
+      .pp-total{font-size:14px;margin:16px -6px 0;padding:11px 8px}
+      .pp-total b{font-size:clamp(18px,5.1vw,22px);letter-spacing:-.4px}
+      .pp-who{font-size:13px}
+    }
+    @media(max-width:380px){
+      .price-pause{padding:12px}
+      .pp-total{font-size:13px}
+      .pp-bubble{font-size:14px;padding:9px 11px;max-width:95%}
+    }
+    @media print{.price-pause{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Сколько специалист просит за одну и ту же работу */
+    .training-price{
+      --tp-warm:#a0362b;--tp-line:#c25b48;--tp-tint:#fff0eb;
+      --tp-height:66px;--tp-x:16.6666667%;--tp-bottom:68px;
+      margin:22px 0 28px;padding:22px 24px 20px;line-height:1.35;
+      border-radius:16px;background:color-mix(in srgb,var(--accent) 4%,var(--surface));
+      border:1px solid color-mix(in srgb,var(--accent) 14%,var(--surface));
+      font-variant-numeric:tabular-nums;break-inside:avoid;
+    }
+    html[data-theme="dark"] .training-price{--tp-warm:#ffad98;--tp-line:#e58a76;--tp-tint:#402925}
+    .tp-heading{font-size:clamp(17px,2.4vw,20px);font-weight:800;letter-spacing:-.3px;text-wrap:balance}
+    .tp-plot{position:relative;margin:20px 0 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:calc(68px + var(--tp-height) + var(--tp-bottom))}
+    .tp-lines{position:absolute;display:block;left:var(--tp-x);width:66.6666667%;height:var(--tp-height);bottom:var(--tp-bottom);overflow:visible}
+    .tp-point{position:relative;display:flex;align-items:center;text-align:center;flex-direction:column;gap:4px;line-height:1.25;color:var(--tp-warm)}
+    .tp-point b{font-size:clamp(23px,3.8vw,28px);font-weight:830;letter-spacing:-.8px;white-space:nowrap;line-height:1.16}
+    .tp-point span{color:var(--text);font-size:15px;font-weight:650}
+    .tp-point i{position:absolute;width:14px;height:14px;background:currentColor;border-radius:50%;box-shadow:0 0 0 5px color-mix(in srgb,currentColor 13%,transparent);left:50%;transform:translate(-50%,-50%)}
+    .tp-low{padding-top:calc(68px + var(--tp-height) + 15px)}
+    .tp-low i{top:calc(68px + var(--tp-height))}
+    .tp-peak{color:var(--accent);height:68px;justify-content:flex-end;padding-bottom:15px}
+    .tp-peak i{top:68px}
+    .tp-peak span{white-space:nowrap}
+    .tp-peak b{font-size:clamp(26px,4vw,32px)}
+    .tp-note{padding:14px 15px;margin:0 -6px;border-radius:10px;background:var(--tp-tint);color:var(--tp-warm);font-weight:700;font-size:17px;line-height:1.42;text-align:center;text-wrap:balance}
+    .tp-note b{font-weight:850;white-space:nowrap}
+    @media(max-width:720px){
+      .training-price{--tp-height:54px;--tp-bottom:62px;padding:18px 15px 15px;margin:18px 0 22px}
+      .tp-plot{margin:17px -4px 15px}
+      .tp-point span{font-size:clamp(12px,3.4vw,15px)}
+      .tp-point b{font-size:clamp(18px,4.7vw,23px);letter-spacing:-.45px}
+      .tp-peak b{font-size:clamp(23px,6.1vw,27px)}
+      .tp-note{font-size:15px;padding:12px 10px;margin:0 -3px}
+      .tp-point i{width:12px;height:12px;box-shadow:0 0 0 4px color-mix(in srgb,currentColor 13%,transparent)}
+    }
+    @media(max-width:380px){
+      .training-price{padding:16px 12px 13px}
+      .tp-plot{margin:12px -5px 12px}
+      .tp-point span{font-size:12px}
+      .tp-point b{font-size:17px}
+      .tp-peak b{font-size:22px}
+    }
+    @media print{.training-price{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Что происходит до того, как клиент услышит цену */
+    .price-thought{
+      --pt-red:#a0362b;--pt-warm:#fff0eb;
+      --pt-line:color-mix(in srgb,var(--accent) 29%,var(--surface));
+      --pt-d:30px;--pt-gap:14px;--pt-pad:24px;
+      margin:20px 0 24px;line-height:1.4;border-radius:16px;
+      background:color-mix(in srgb,var(--accent) 4%,var(--surface));
+      border:1px solid color-mix(in srgb,var(--accent) 14%,var(--surface));
+      overflow:hidden;break-inside:avoid;font-variant-numeric:tabular-nums;
+    }
+    html[data-theme="dark"] .price-thought{--pt-red:#ffad98;--pt-warm:#402925}
+    .pt-inner{padding:19px var(--pt-pad) 21px}
+    .pt-label{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;
+      color:var(--accent);line-height:1.25;letter-spacing:.9px;text-transform:uppercase}
+    .pt-label svg{width:var(--pt-d);height:23px;flex-shrink:0;display:block}
+    .pt-label:after{content:"";flex:1;background:currentColor;height:1px;opacity:.23;margin-left:4px}
+    .pt-step{position:relative;display:grid;grid-template-columns:var(--pt-d) minmax(0,1fr);
+      column-gap:var(--pt-gap);align-items:start;padding:0;line-height:1.4}
+    .pt-inner .pt-step:not(:last-child){padding-bottom:17px}
+    .pt-inner .pt-step:not(:last-child):before{content:"";position:absolute;left:calc(var(--pt-d) / 2 - 1px);width:2px;top:var(--pt-d);bottom:0;background:var(--pt-line)}
+    .pt-num{display:grid;place-items:center;width:var(--pt-d);height:var(--pt-d);border-radius:50%;
+      border:1.5px solid var(--pt-line);background:var(--surface);color:var(--accent);font-weight:800;font-size:14px}
+    .pt-label+.pt-step{margin-top:14px}
+    .pt-start .pt-num{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+    .pt-body{padding-top:3px;min-width:0}
+    .pt-body b{font-size:17px;line-height:1.36;letter-spacing:-.24px;font-weight:750}
+    .pt-words{font-size:15.5px;color:var(--muted);margin:3px 0 0;line-height:1.46;text-wrap:pretty}
+    .pt-start .pt-body,.pt-end .pt-body{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:0;min-height:var(--pt-d)}
+    .pt-body .pt-amount{font-size:clamp(23px,3.8vw,28px);font-weight:830;letter-spacing:-.7px;line-height:1.1;color:var(--accent);white-space:nowrap}
+    .pt-out{padding:16px var(--pt-pad) 20px;background:var(--pt-warm)}
+    .pt-out .pt-label,.pt-out .pt-amount{color:var(--pt-red)}
+    .pt-end .pt-num{background:var(--pt-red);color:var(--surface);border-color:transparent}
+    .pt-out .pt-step{margin-top:12px}
+    .pt-out .pt-quote{font-size:17px;letter-spacing:-.18px;font-weight:600;display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 6px}
+    .pt-diff{color:var(--pt-red);font-size:17px;font-weight:800;white-space:nowrap;line-height:1.4;border:1px solid color-mix(in srgb,var(--pt-red) 32%,transparent);padding:4px 10px;border-radius:9px}
+    @media(max-width:720px){
+      .price-thought{--pt-d:25px;--pt-pad:15px;--pt-gap:10px;margin:17px 0 19px;border-radius:14px}
+      .pt-inner{padding-block:15px 16px}.pt-label{font-size:11.5px;gap:8px;letter-spacing:.65px}.pt-label svg{height:20px}
+      .pt-inner .pt-step:not(:last-child){padding-bottom:15px}
+      .pt-num{font-size:13px}.pt-body{padding-top:1px}.pt-body b{font-size:15.5px}.pt-words{font-size:14.5px;line-height:1.42}
+      .pt-body .pt-amount{font-size:clamp(19px,5.3vw,23px)}
+      .pt-out{padding-block:14px 16px}.pt-out .pt-quote{font-size:15px}
+      .pt-diff{font-size:14px;padding:3px 6px}
+      .pt-end .pt-body{align-items:flex-start}.pt-out .pt-step{margin-top:11px}
+    }
+    @media(max-width:485px){
+      .pt-out .pt-quote{display:grid;gap:5px}
+      .pt-quote span{white-space:nowrap}
+      .pt-body .pt-amount{font-size:20px}
+      .pt-start .pt-body{flex-wrap:wrap;gap:4px 7px}
+      .pt-out .pt-amount{line-height:1.25}
+    }
+    @media(max-width:360px){
+      .price-thought{--pt-gap:8px;--pt-pad:12px}
+      .pt-body b{font-size:15px}.pt-body .pt-amount{font-size:18px}
+      .pt-out .pt-quote{font-size:14px}.pt-diff{font-size:13px}
+      .pt-end .pt-body{gap:4px}
+    }
+    @media print{.price-thought{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Сначала переживание, потом скидка и только потом объяснение */
+    .price-reason{
+      --pr-red:#a0362b;--pr-bg:#fff0eb;--pr-center:#165d58;--pr-gap:23px;
+      border:1px solid color-mix(in srgb,var(--accent) 15%,var(--surface));
+      background:color-mix(in srgb,var(--accent) 4%,var(--surface));
+      border-radius:16px;margin:22px 0 28px;padding:22px 24px 20px;
+      font-variant-numeric:tabular-nums;line-height:1.4;break-inside:avoid;
+    }
+    html[data-theme="dark"] .price-reason{--pr-red:#ffad98;--pr-bg:#402925;--pr-center:#185b55}
+    .pr-title{font-size:clamp(20px,3vw,24px);font-weight:820;letter-spacing:-.6px;line-height:1.2}
+    .pr-flow{display:grid;grid-template-columns:1fr;justify-items:center;gap:8px;
+      text-align:center;margin:20px auto;color:var(--text)}
+    .pr-thought{display:flex;flex-direction:column;align-items:center;gap:5px}
+    .pr-when{font-size:12px;line-height:1.4;font-weight:800;letter-spacing:1px;
+      text-transform:uppercase;color:var(--accent)}
+    .pr-word{font-size:18px;font-weight:610;max-width:31em;letter-spacing:-.2px;text-wrap:balance}
+    .pr-down{height:var(--pr-gap);width:20px;display:block;color:var(--accent)}
+    .pr-choice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+      width:min(100%,410px);box-sizing:border-box;border-radius:14px;background:var(--pr-center);color:#fff;
+      padding:15px 12px}
+    .pr-numbers{display:flex;justify-content:center;align-items:center;gap:19px;
+      line-height:1.15;letter-spacing:-.6px;white-space:nowrap}
+    .pr-numbers del{font-size:25px;font-weight:650;color:#d4e6e2;text-decoration-thickness:2px}
+    .pr-numbers b{font-size:30px;font-weight:820}
+    .pr-numbers svg{display:block;width:34px;height:20px;flex-shrink:0;color:#ccede7}
+    .pr-choice .pr-effect{font-size:16px;font-weight:540;line-height:1.4;text-wrap:balance}
+    .pr-ask{background:var(--pr-bg);color:var(--pr-red);border-radius:10px;font-weight:740;
+      margin:2px -6px 0;padding:13px 10px;text-align:center;font-size:17px;text-wrap:balance}
+    @media(max-width:720px){
+      .price-reason{--pr-gap:20px;padding:18px 15px 15px;border-radius:14px;margin:19px 0 24px}
+      .pr-title{font-size:19px;letter-spacing:-.4px}
+      .pr-flow{gap:7px;margin:17px auto}
+      .pr-when{font-size:11.5px;letter-spacing:.8px}
+      .pr-word{font-size:16px;line-height:1.4}
+      .pr-numbers{gap:12px}.pr-numbers b{font-size:25px}.pr-numbers del{font-size:21px}
+      .pr-choice{padding:14px 8px;gap:6px;border-radius:12px}
+      .pr-numbers svg{width:26px;height:17px}
+      .pr-effect,.pr-choice .pr-effect{font-size:14px}
+      .pr-ask{font-size:15px;padding:12px 9px;margin:0 -3px}
+    }
+    @media(max-width:375px){
+      .price-reason{padding:16px 12px 13px}
+      .pr-numbers{gap:10px}.pr-numbers b{font-size:22px}.pr-numbers del{font-size:19px}
+      .pr-numbers svg{width:22px}
+    }
+    @media print{.price-reason{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Одна заявка, два варианта договорённости */
+    .lead-call{
+      --lc-red:#a0362b;--lc-rose:#fff0eb;--lc-teal:#155f55;--lc-mint:#e1f3eb;
+      --lc-rail:color-mix(in srgb,var(--accent) 45%,var(--surface));
+      --lc-gap:14px;
+      margin:22px 0 28px;padding:22px 21px 20px;line-height:1.4;border-radius:16px;
+      background:color-mix(in srgb,var(--accent) 4%,var(--surface));
+      border:1px solid color-mix(in srgb,var(--accent) 15%,var(--surface));
+      font-variant-numeric:tabular-nums;break-inside:avoid;
+    }
+    html[data-theme="dark"] .lead-call{
+      --lc-red:#ffad98;--lc-rose:#402925;--lc-teal:#80d8c3;--lc-mint:#173c34;
+    }
+    .lc-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 auto 20px;max-width:620px}
+    .lc-point{display:flex;flex-direction:column;align-items:center;text-align:center;gap:7px;position:relative;
+      color:var(--text);font-size:15px;line-height:1.28;font-weight:650;letter-spacing:-.15px}
+    .lc-symbol{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;
+      background:var(--lc-mint);color:var(--lc-teal)}
+    .lc-symbol svg{display:block;width:26px;height:26px}
+    .lc-point:nth-child(2) .lc-symbol{background:var(--lc-rose);color:var(--lc-red)}
+    .lc-point:last-child .lc-symbol{background:var(--surface2);color:var(--muted)}
+    .lc-point .lc-arrow{position:absolute;height:2px;left:calc(50% + 36px);width:calc(100% - 72px);top:24px;
+      background:var(--lc-rail);border-radius:8px}
+    .lc-point .lc-arrow:after{content:'';position:absolute;right:0;top:50%;width:7px;height:7px;
+      border-top:2px solid var(--lc-rail);border-right:2px solid var(--lc-rail);transform:translateY(-50%) rotate(45deg)}
+    .lc-question{font-size:clamp(20px,3vw,24px);font-weight:820;text-align:center;letter-spacing:-.5px;line-height:1.25;text-wrap:balance}
+    .lc-fork{width:calc(50% + var(--lc-gap) / 2);height:18px;border:2px solid var(--lc-rail);border-bottom:0;
+      border-radius:9px 9px 0 0;margin:20px auto 0;position:relative}
+    .lc-fork:before{content:'';position:absolute;width:2px;left:50%;top:-14px;height:14px;background:var(--lc-rail);transform:translateX(-1px)}
+    .lc-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--lc-gap)}
+    .lc-case{--lc-ink:var(--lc-red);--lc-bg:var(--lc-rose);display:flex;flex-direction:column;
+      background:var(--surface);border:1px solid color-mix(in srgb,var(--lc-ink) 24%,var(--surface));border-radius:14px;overflow:hidden}
+    .lc-clear{--lc-ink:var(--lc-teal);--lc-bg:var(--lc-mint)}
+    .lc-answer{background:var(--lc-bg);color:var(--lc-ink);padding:12px 10px;text-align:center;
+      font-size:clamp(17px,2.7vw,21px);line-height:1.25;font-weight:820;letter-spacing:-.3px}
+    .lc-body{padding:16px;flex-grow:1;font-size:15px;line-height:1.45;text-wrap:pretty}
+    .lc-body b{display:block;font-weight:750;margin:0 0 7px;font-size:16px;line-height:1.35;letter-spacing:-.18px}
+    .lc-then{display:block;margin-top:12px}
+    .lc-money{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap;
+      margin:0 16px;padding:12px 0 14px;border-top:1px solid var(--border);font-size:14px;font-weight:580;color:var(--muted)}
+    .lc-money strong{font-size:clamp(20px,3.2vw,24px);color:var(--lc-ink);line-height:1.1;white-space:nowrap;letter-spacing:-.55px}
+    @media(max-width:720px){
+      .lead-call{padding:17px 14px 14px;margin:17px 0 21px;border-radius:14px;--lc-gap:10px}
+      .lc-flow{margin:0 auto 16px}
+      .lc-point{font-size:14px}
+      .lc-answer{font-size:17px}
+      .lc-body{padding:14px;font-size:14.5px}
+      .lc-body b{font-size:15px}
+      .lc-money{margin:0 14px;font-size:13px}
+    }
+    @media(max-width:575px){
+      .lc-flow{margin-inline:-6px}
+      .lc-symbol{width:40px;height:40px}
+      .lc-symbol svg{width:22px;height:22px}
+      .lc-point{font-size:13px}
+      .lc-point .lc-arrow{top:19px;left:calc(50% + 27px);width:calc(100% - 54px)}
+      .lc-point .lc-arrow:after{width:6px;height:6px}
+      .lc-question{margin-bottom:14px;font-size:19px}
+      .lc-fork{display:none}
+      .lc-compare{grid-template-columns:minmax(0,1fr)}
+      .lc-answer{padding:10px 12px;text-align:left}
+      .lc-body{padding:11px 12px 12px;font-size:14px;line-height:1.4}
+      .lc-body b{margin-bottom:4px}
+      .lc-money{margin:0 12px;padding:9px 0 11px}
+    }
+    @media(max-width:380px){
+      .lead-call{padding:15px 11px 12px}
+      .lc-point{font-size:12px}
+      .lc-question{font-size:18px}
+      .lc-money strong{font-size:19px}
+    }
+    @media print{.lead-call{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Один и тот же вопрос до сессии и на следующем созвоне */
+    .same-question{
+      --sq-red:#963d30;--sq-rose:#fff1ec;--sq-green:#155e55;--sq-mint:#e1f3eb;
+      --sq-rail:color-mix(in srgb,var(--accent) 32%,var(--surface));
+      --sq-icon:44px;--sq-pad:20px;--sq-gap:16px;
+      margin:22px 0 28px;border-radius:17px;
+      background:var(--surface);border:1px solid var(--border);
+      overflow:hidden;line-height:1.42;break-inside:avoid;
+    }
+    html[data-theme="dark"] .same-question{
+      --sq-red:#ffb4a1;--sq-rose:#382723;--sq-green:#84ddc5;--sq-mint:#163a32;
+    }
+    .sq-phase{
+      display:grid;grid-template-columns:var(--sq-icon) minmax(0,1fr);column-gap:var(--sq-gap);
+      padding:var(--sq-pad) calc(var(--sq-pad) + 2px);position:relative;
+      --sq-tone:var(--accent);--sq-fill:var(--surface);background:var(--sq-fill)
+    }
+    .sq-before{--sq-tone:var(--sq-red);--sq-fill:var(--sq-rose)}
+    .sq-after{--sq-tone:var(--sq-green);--sq-fill:var(--sq-mint)}
+    .sq-pic{grid-column:1;grid-row:1 / 4;width:var(--sq-icon);height:var(--sq-icon);display:grid;place-items:center;
+      border-radius:50%;background:var(--surface);color:var(--sq-tone);align-self:start;
+      border:1px solid color-mix(in srgb,var(--sq-tone) 15%,transparent);position:relative}
+    .sq-pic svg{display:block;width:60%;height:60%}
+    .sq-pic img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+    .sq-label,.sq-line,.sq-copy{grid-column:2}
+    .sq-label{color:var(--sq-tone);font-size:12px;line-height:1.35;letter-spacing:1px;
+      font-weight:800;text-transform:uppercase;align-self:start}
+    .sq-line{font-size:clamp(18px,2.7vw,21px);line-height:1.32;letter-spacing:-.4px;
+      font-weight:780;margin-top:5px;text-wrap:pretty}
+    .sq-copy{font-size:16px;margin-top:8px;line-height:1.5;text-wrap:pretty}
+    .sq-session .sq-line{font-size:17px;font-weight:650;line-height:1.45;max-width:37em;letter-spacing:-.15px}
+    .sq-session .sq-copy{color:var(--muted);max-width:40em}
+    .sq-arrow{display:block;position:absolute;z-index:1;left:calc(var(--sq-pad) + 2px + var(--sq-icon) / 2);
+      width:26px;height:26px;bottom:0;transform:translate(-50%,50%);
+      background:var(--surface);color:var(--accent);border:1px solid var(--sq-rail);
+      border-radius:50%;padding:5px}
+    .sq-lesson{display:block;padding:14px 18px;font-size:17px;font-weight:730;text-align:center;
+      line-height:1.4;background:var(--sq-green);color:var(--surface);text-wrap:balance}
+    .sq-lesson strong{font-weight:850}
+    @media(max-width:720px){
+      .same-question{--sq-pad:16px;--sq-gap:11px;--sq-icon:38px;margin:17px 0 21px}
+      .sq-label{font-size:11.5px;letter-spacing:.7px}
+      .sq-line{font-size:18px}
+      .sq-copy{font-size:15px}
+      .sq-session .sq-line{font-size:16px}
+      .sq-lesson{font-size:16px;padding:13px 15px}
+    }
+    @media(max-width:540px){
+      .same-question{--sq-icon:34px;--sq-gap:10px;--sq-pad:14px}
+      .sq-phase{padding:16px 14px}
+      .sq-pic{grid-row:1;align-self:center}
+      .sq-label{align-self:center;line-height:1.4;letter-spacing:.6px}
+      .sq-line,.sq-copy{grid-column:1/-1}
+      .sq-line{font-size:17px;margin-top:8px;letter-spacing:-.23px}
+      .sq-session .sq-line{font-size:15.5px}
+      .sq-copy{font-size:14.5px;line-height:1.43;margin-top:6px}
+      .sq-lesson{font-size:15px}
+      .sq-arrow{left:50%;width:22px;height:22px;padding:4px}
+    }
+    @media print{.same-question{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+    /* Срок работы с Ветто и сумма четырёх продаж */
+    .vetto-result{
+      --vr-soft:#e2f2eb;--vr-green:#155e55;--vr-warm:#fff0eb;--vr-red:#a0362b;
+      --vr-check:40px;--vr-pad:22px;--vr-track:#91bdb2;
+      background:var(--surface);border:1px solid var(--border);border-radius:17px;
+      overflow:hidden;margin:22px 0 24px;line-height:1.4;break-inside:avoid;
+      font-variant-numeric:tabular-nums
+    }
+    html[data-theme="dark"] .vetto-result{
+      --vr-soft:#163b34;--vr-green:#8fe0ce;--vr-warm:#3b2724;--vr-red:#ffb29f;--vr-track:#43786e
+    }
+    .vr-period{display:flex;align-items:center;justify-content:center;gap:10px;
+      padding:18px var(--vr-pad) 16px;font-weight:650;font-size:17px;
+      letter-spacing:-.25px;text-align:center;text-wrap:balance}
+    .vr-period svg{height:21px;width:21px;flex-shrink:0;color:var(--accent)}
+    .vr-change{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative;
+      gap:10px;margin:0 var(--vr-pad)}
+    .vr-side{padding:16px 21px;border-radius:12px;background:var(--vr-warm);
+      font-size:16px;font-weight:580;line-height:1.45;text-wrap:pretty}
+    .vr-side b{color:var(--vr-red);display:block;font-size:12px;line-height:1.3;
+      font-weight:820;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+    .vr-side:first-child{padding-right:29px}
+    .vr-side:last-child{padding-left:29px;background:var(--vr-soft)}
+    .vr-side:last-child b{color:var(--vr-green)}
+    .vr-switch{display:grid;place-items:center;position:absolute;top:50%;left:50%;
+      transform:translate(-50%,-50%);border-radius:50%;background:var(--surface);
+      color:var(--accent);width:36px;height:36px}
+    .vr-switch svg{width:20px;height:20px;display:block}
+    .vr-series{padding:23px var(--vr-pad) 24px}
+    .vr-series-title{text-align:center;font-weight:820;font-size:clamp(20px,3vw,24px);
+      letter-spacing:-.55px;line-height:1.25;margin-bottom:17px}
+    .vr-calls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;margin:0}
+    .vr-calls li{display:flex;flex-direction:column;align-items:center;position:relative;gap:9px;
+      margin:0;padding:0;color:var(--muted);font-size:14px;font-weight:600;line-height:1.25}
+    .vr-check{position:relative;display:grid;place-items:center;border-radius:50%;
+      background:var(--vr-green);color:var(--surface);width:var(--vr-check);height:var(--vr-check);
+      box-shadow:0 0 0 4px var(--vr-soft)}
+    .vr-check svg{height:57%;width:57%;display:block}
+    .vr-calls li:not(:last-child):before{content:"";position:absolute;
+      width:calc(100% - var(--vr-check) - 12px);height:2px;background:var(--vr-track);
+      left:calc(50% + var(--vr-check)/2 + 6px);top:calc(50% - 1px)}
+    .vr-calls li b{font-size:inherit;color:var(--vr-green);font-weight:780}
+    .vr-total{background:#155e55;color:#fff;display:flex;gap:12px;
+      align-items:center;justify-content:space-between;padding:18px 26px}
+    .vr-total strong{font-size:clamp(30px,5vw,39px);line-height:1.13;font-weight:850;
+      letter-spacing:-1.15px;white-space:nowrap}
+    .vr-total span{font-size:17px;font-weight:700;line-height:1.3}
+    .vr-total small{display:block;color:#dbf4eb;font-size:14px;font-weight:500;margin-top:3px}
+    @media(max-width:720px){
+      .vetto-result{--vr-pad:14px;--vr-check:34px;border-radius:14px;margin:18px 0 20px}
+      .vr-period{padding:15px 11px;font-size:15px;gap:7px}
+      .vr-period svg{width:18px;height:18px}
+      .vr-side{padding:13px 15px;font-size:14.5px}
+      .vr-side:first-child{padding-right:20px}
+      .vr-side:last-child{padding-left:20px}
+      .vr-side b{font-size:11.5px;margin-bottom:4px}
+      .vr-series{padding:19px 8px 20px}.vr-series-title{font-size:20px;margin-bottom:15px}
+      .vr-calls li{font-size:13px;gap:8px}
+      .vr-total{padding:16px 18px}.vr-total span{font-size:15px}.vr-total small{font-size:13px}
+    }
+    @media(max-width:520px){
+      .vr-change{grid-template-columns:1fr;gap:8px}
+      .vr-side,.vr-side:first-child,.vr-side:last-child{padding:11px 15px;font-size:14px}
+      .vr-side:first-child{padding-bottom:15px}
+      .vr-side:last-child{padding-top:15px}
+      .vr-switch{width:27px;height:27px}
+      .vr-switch svg{width:16px;height:16px;transform:rotate(90deg)}
+      .vr-total{flex-direction:column;text-align:center;gap:5px;padding:13px 10px 15px}
+      .vr-total strong{font-size:32px}
+      .vr-total small{margin-top:2px}
+    }
+    @media(max-width:390px){
+      .vetto-result{--vr-pad:11px;--vr-check:30px}
+      .vr-period{font-size:14px;gap:6px}
+      .vr-series{padding:18px 4px 19px}
+      .vr-calls li{font-size:12px;gap:8px;letter-spacing:-.25px}
+      .vr-series-title{font-size:18px}
+    }
+    @media print{.vetto-result{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+  </style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="head">
+    <a class="site-author" href="#top" aria-label="Сергей Дементьев, бизнес-психолог. В начало статьи">
+      <img src="img/author.webp" width="46" height="46" alt="">
+      <span class="site-identity">
+        <b class="site-name">Сергей <span>Дементьев</span></b>
+        <span class="site-role">бизнес-психолог</span>
+      </span>
+    </a>
+    <div class="actions">
+      <a class="btn top-text" id="tocBtn" href="#toc">Содержание</a>
+      <button class="btn" id="themeBtn" aria-label="Сменить тему">☾</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <span class="eyebrow">Статья · психология продаж</span>
+    <h1>Как нельзя называть цену за свою работу</h1>
+    <p class="lead">5 причин, по которым вы сами снижаете цену и предлагаете клиенту скидку, о которой он вас даже не просил.</p>
+    <div class="author-chip"><div class="ava"><img src="img/author.webp" alt=""></div><div><b>Сергей Дементьев</b><span>бизнес-психолог</span></div></div>
+  </section>
+
+  <article>
+    <div class="intro">
+      <p>Вы знаете, сколько стоит ваша работа, а клиенту называете меньше, да ещё тут же добавляете «но можно обсудить».</p>
+      <p>Или вы называете цену, клиент легко соглашается, а у вас в голове сразу «надо было сказать больше».</p>
+      <p>А бывает, что вы всё-таки заставляете себя назвать нормальную цену. И пока клиент думает, вы уже объясняете, почему так дорого и что можно сделать подешевле.</p>
+      <p>Причём вы прекрасно знаете, как нужно продавать, что говорить и как говорить. Может, вы ещё и других этому учите.</p>
+      <p class="big"><strong>А самому-то почему так стрёмно назвать цену за свою работу?</strong></p>
+    </div>
+
+    <div class="promise">
+      <div class="card accent"><h3 class="label">📌 Что вы узнаете из этой статьи</h3>
+        <ul>
+          <li>Какими двумя способами вы теряете деньги, пока клиент молчит.</li>
+          <li>Почему даже после хорошего тренинга продаж всё может вернуться на круги своя.</li>
+          <li>Почему новичку бывает проще назвать высокую цену, чем опытному специалисту.</li>
+          <li>Какие пять защитных программ я чаще всего нахожу у своих клиентов.</li>
+        </ul>
+      </div>
+      <div class="card"><div class="label">А ближе к концу</div>
+        <p>Расскажу про тренера по голосу, который поднял цену и стал под любым предлогом переносить созвоны с клиентами.</p>
+        <p>И дам три вопроса, которые помогут вам понять, зачем вы в последний раз скинули цену.</p>
+      </div>
+    </div>
+    <nav class="toc" id="toc">
+      <h2>Содержание</h2>
+      <ol class="toc-list">
+        <li><a href="#me"><span class="tn">1</span><span class="tt">Кто я</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#two-ways"><span class="tn">2</span><span class="tt">Два способа потерять деньги</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#sales"><span class="tn">3</span><span class="tt">Почему кажется, что дело в продажах</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#program"><span class="tn">4</span><span class="tt">Клиент отменил созвон. А вы обрадовались</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#mistake"><span class="tn">5</span><span class="tt">Почему опытный специалист может сомневаться больше новичка</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#approach"><span class="tn">6</span><span class="tt">Как я с этим работаю</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#five"><span class="tn">7</span><span class="tt">Пять защитных программ</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#case"><span class="tn">8</span><span class="tt">История Ветто Апрелева</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#check"><span class="tn">9</span><span class="tt">Три вопроса про ваш последний созвон</span><span class="ta" aria-hidden="true">→</span></a></li>
+        <li><a href="#next"><span class="tn">10</span><span class="tt">Если узнали себя</span><span class="ta" aria-hidden="true">→</span></a></li>
+      </ol>
+    </nav>
+
+    <section id="me">
+      <h3 class="kicker">🧑‍💼 Кто я</h3>
+      <div class="author">
+        <div class="photo"><img src="img/author.webp" alt="Сергей Дементьев, бизнес-психолог"></div>
+        <div>
+          <p>Меня зовут Сергей. Я психолог, а не тренер по продажам, поэтому секретных продающих фишечек не будет)</p>
+          <ul>
+            <li>Раньше я занимался маркетингом и сам продавал обучение за 200 тысяч рублей.</li>
+            <li>Около 5 лет работаю психологом. За это время у меня было больше 200 клиентов.</li>
+            <li>В основном работаю с мужчинами, которые сами продают свои услуги. Среди них предприниматели, фрилансеры, эксперты, маркетологи.</li>
+          </ul>
+          <p>Суть моей работы в том, что я помогаю человеку зарабатывать больше, меняя автоматические реакции. Те самые, из-за которых человек умом знает, как надо, а всё равно делает по-другому.</p>
+          <p>Если захотите разобраться именно со своей ситуацией, в конце расскажу, как попасть ко мне на бесплатную диагностику.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="two-ways">
+      <div class="kicker">⚠️ Где уходят деньги</div>
+      <h2>Два способа потерять деньги в момент, когда вы называете цену</h2>
+      <div class="steps">
+        <div class="step" id="schema-1"><div class="step-body"><div class="n">1</div><div>
+          <h3>Вы называете цену ниже, чем хотели</h3>
+          <figure class="price-cut" aria-label="Две цены за один и тот же объём работы">
+            <div class="pc-row"><span>Хотели назвать</span><b>100&thinsp;000&nbsp;₽</b></div>
+            <div class="pc-strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="pc-row"><span>Назвали клиенту</span><b>80&thinsp;000&nbsp;₽</b></div>
+            <div class="pc-strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="pc-saved"></i></div>
+            <figcaption class="pc-row pc-result"><span>Скидка, о которой вас не просили</span><b>−20&thinsp;000&nbsp;₽</b></figcaption>
+          </figure>
+          <p>Допустим, собирались взять за работу 100 тысяч, а взяли 80. Кажется, ну что такого, чуть меньше денег, зато клиент купил.</p>
+          <p>Если у вас за месяц пять таких клиентов, разница уже 100 тысяч. Столько вы хотели получить за целый проект.</p>
+          <p>Купили бы у вас все пятеро за 100? Я не знаю. Вы, кстати, тоже.</p>
+          <p><strong>Вы им эту цену даже не предложили.</strong></p>
+          <p>А бывает, что вам так даже спокойнее. Кажется, если вы возьмёте поменьше, то и спрос с вас будет поменьше.</p>
+          <p>А вы с клиентом об этом договорились?</p>
+          <p>Он вам заплатил ровно столько, сколько вы попросили. И совершенно справедливо рассчитывает получить за эти деньги всё, о чём вы договорились.</p>
+        </div></div></div>
+        <div class="step" id="schema-2"><div class="step-body"><div class="n">2</div><div>
+          <h3>Вы называете нормальную цену и тут же начинаете за неё оправдываться</h3>
+          <figure class="price-pause" aria-label="Как вы сами снижаете цену, пока клиент молчит">
+            <div class="pp-person">
+              <span class="pp-who">Вы</span>
+              <div class="pp-bubble pp-first">За весь проект возьму <strong>100&thinsp;000&nbsp;₽</strong>.</div>
+            </div>
+            <div class="pp-silence">
+              <span class="pp-pause" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><rect x="2.5" y="1.5" width="3" height="11" rx="1"/><rect x="8.5" y="1.5" width="3" height="11" rx="1"/></svg></span>
+              <span>Клиент молчит</span>
+            </div>
+            <div class="pp-person">
+              <span class="pp-who">И снова вы</span>
+              <div class="pp-bubble">Там просто работы много… Можно и частями.</div>
+              <div class="pp-bubble pp-last">А если сразу оплатите, я и за <strong>80&thinsp;000&nbsp;₽</strong> сделаю.</div>
+            </div>
+            <figcaption class="pp-total"><span>Скидка без торга</span><b>−20&thinsp;000&nbsp;₽</b></figcaption>
+          </figure>
+          <p>Вы заставили себя произнести эти 100 тысяч. Клиент молчит.</p>
+          <p>И вы начинаете рассказывать, сколько у вас уйдёт времени на эту работу, сколько за то же самое берут другие, что можно заплатить частями. А если оплатить сразу, то вы, в принципе, и за 80 сделаете.</p>
+          <p><strong>Он вас вообще об этом спрашивал?</strong></p>
+        </div></div></div>
+      </div>
+      <p>А можно совместить оба способа. Вместо 100 тысяч назвать 80 и тут же добавить «но можно обсудить».</p>
+      <blockquote><p>💡 Вы уже поторговались с клиентом. Причём без его участия)</p></blockquote>
+    </section>
+    <section id="sales">
+      <div class="kicker">🤔 Привычный путь</div>
+      <h2>Почему кажется, что дело в продажах</h2>
+      <p class="big">В момент, когда нужно назвать цену, в голове крутится что-нибудь вроде «клиент испугается и уйдёт», «у людей сейчас нет денег», «моя работа не тянет на такую сумму».</p>
+      <p>Мысли выглядят разумными, поэтому им веришь. Хотя по сути вы не знаете наверняка, дорого клиенту или нет. Вы просто взяли и сами за него решили.</p>
+      <p>Дальше логика понятная. Раз не получается, значит, не хватает навыка. И пошли книги про продажи, ролики про уверенность, тренинги, скрипты.</p><p>А перед созвоном подышать, встать в сильную позу, выпить кофе покрепче.</p>
+
+      <h3 id="schema-3">Что из этого выходит</h3>
+      <p>Сразу после хорошего тренинга действительно можно сделать одну, две, три продажи. На заряде, на свежих знаниях. А потом всё может вернуться на круги своя.</p>
+      <figure class="training-price" aria-label="Пример того, как может меняться цена за одну и ту же работу">
+        <div class="tp-heading">За одну и ту же работу вы просите…</div>
+        <div class="tp-plot">
+          <svg class="tp-lines" viewBox="0 0 400 66" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 66 H400" fill="none" stroke="var(--muted)" stroke-opacity=".46" stroke-width="1.5" stroke-dasharray="4 5" vector-effect="non-scaling-stroke"/>
+            <path d="M0 66 L200 0" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+            <path d="M200 0 L400 66" fill="none" stroke="var(--tp-line)" stroke-linecap="round" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div class="tp-point tp-low"><i aria-hidden="true"></i><b>80&thinsp;000&nbsp;₽</b><span>До тренинга</span></div>
+          <div class="tp-point tp-peak"><span>Сразу после тренинга</span><b>100&thinsp;000&nbsp;₽</b><i aria-hidden="true"></i></div>
+          <div class="tp-point tp-low"><i aria-hidden="true"></i><b>80&thinsp;000&nbsp;₽</b><span>Спустя время</span></div>
+        </div>
+        <figcaption class="tp-note">Скрипт вы помните. А&nbsp;<b>20&nbsp;тысяч</b> опять скинули.</figcaption>
+      </figure>
+      <p>Я это знаю по себе. Ещё давно, когда я занимался маркетингом, продавал обучение продюсированию за 200 тысяч.</p>
+      <p>Перед каждым созвоном брал большой капучино с парой дополнительных эспрессо и продавал на диком заряде. Некоторые оплачивали прямо на созвоне.</p>
+      <p>Но тревога никуда не делась. После продажи начиналось самое интересное.</p>
+      <p class="big"><strong>«А вывезу ли я?»</strong></p>
+      <p>Хотя и с навыками, и с кейсами у меня всё было в порядке.</p>
+      <p>Ну и чему меня в тот момент надо было научить на тренинге продаж? Я же уже продал. Человек деньги перевёл, а я теперь переживаю, как бы его не подвести.</p>
+      <p>Тревога ушла, только когда специалисты помогли мне разобраться, чего конкретно я боюсь, и изменить эту реакцию. Теми же методами, которыми я сейчас работаю с клиентами.</p>
+      <div class="callout">
+        <p>Можно прекрасно знать, как продавать, и при этом бояться называть цену. И с силой воли у вас может быть всё в порядке.</p>
+        <p><strong>Скрипт вам подскажет, что сказать, если клиент откажется. А если вы боитесь, что он согласится?</strong></p>
+      </div>
+    </section>
+    <section id="program">
+      <div class="kicker">🔍 Что происходит на самом деле</div>
+      <h2>Клиент отменил созвон. А вы обрадовались</h2>
+      <p>Договорились с потенциальным клиентом созвониться. Есть вполне реальная возможность сегодня заработать денег. И тут человек отменяет созвон или просит перенести его на другой день.</p>
+      <p>И у вас внутри такое <strong>«Фух, хорошо!»</strong></p>
+      <p>Когда я на одном из своих эфиров спросил у участников, кому это знакомо, чат засыпали плюсами.</p>
+      <p class="big">А что хорошо-то? Вы же хотели заработать.</p>
+      <p>По сути, вам предстояло просто поговорить с человеком. Узнать, что ему нужно, рассказать, чем вы можете помочь и сколько это стоит. Он бы подумал и решил, подходит ему это или нет.</p>
+      <p>А вам прямо полегчало от того, что сегодня этого делать не придётся.</p>
+      <p><strong>Иногда только по тому, как сильно вас отпустило, когда созвон отменился, вы и понимаете, насколько вы до этого напряглись.</strong></p>
+      <h3>А от чего конкретно вам полегчало?</h3>
+      <p>Вот если вас приятель спросит, сколько вы берёте за свою работу, вы ему совершенно спокойно скажете, что 100 тысяч.</p>
+      <p>А когда то же самое спрашивает потенциальный клиент, эти 100 тысяч уже как-то тяжеловато произносить. Хотя, казалось бы, вы и в том и в другом случае просто отвечаете на один и тот же вопрос.</p>
+      <p>Разница в том, что приятель дальше пойдёт по своим делам. А клиент может взять и заплатить. И тогда, по вашим ощущениям, за эти деньги он с вас ой как спросит.</p><p>Покажу на примере специалиста по рекламе.</p>
+      <figure class="price-thought" id="schema-4" aria-label="Как вы успеваете скинуть 20 тысяч ещё до того, как назвали цену">
+        <div class="pt-inner">
+          <div class="pt-label">
+            <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 16.5a5 5 0 0 1-2.2-9.4A5.2 5.2 0 0 1 14 3.8a5.2 5.2 0 0 1 8.3 3.3 5.1 5.1 0 0 1-2.6 9.5h-3.2a5 5 0 0 1-7.5 0z"/>
+              <circle cx="6" cy="20" r="1.45"/><circle cx="2.4" cy="22.4" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            Что у вас в голове
+          </div>
+          <div class="pt-step pt-start">
+            <span class="pt-num">1</span>
+            <div class="pt-body"><b>Оценили работу</b><strong class="pt-amount">100&thinsp;000&nbsp;₽</strong></div>
+          </div>
+          <div class="pt-step">
+            <span class="pt-num">2</span>
+            <div class="pt-body"><b>Вспомнили прошлого заказчика</b>
+              <div class="pt-words">«Я ему рекламу настроил, заявки привёл. А потом ещё объяснял, почему у него продаж мало».</div>
+            </div>
+          </div>
+          <div class="pt-step">
+            <span class="pt-num">3</span>
+            <div class="pt-body"><b>Внутри всё сжалось</b>
+              <div class="pt-words">«А вдруг и тут за эти деньги мне придётся отвечать за весь отдел продаж?»</div>
+            </div>
+          </div>
+          <div class="pt-step">
+            <span class="pt-num">4</span>
+            <div class="pt-body"><b>Мысленно скинули 20 тысяч</b>
+              <div class="pt-words">«Возьму поменьше, с меня и спросят поменьше». И сразу как-то спокойнее.</div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-out">
+          <div class="pt-label">
+            <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 3h14a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H12l-6 4v-4.1A4 4 0 0 1 3 14V7a4 4 0 0 1 4-4z"/>
+              <path d="M9 8.6h10M9 12.5h6"/>
+            </svg>
+            Что услышал клиент
+          </div>
+          <div class="pt-step pt-end">
+            <span class="pt-num">5</span>
+            <div class="pt-body">
+              <div class="pt-quote"><strong class="pt-amount">«80&thinsp;000&nbsp;₽.</strong> <span>Но можно обсудить»</span></div>
+              <span class="pt-diff">−20&thinsp;000&nbsp;₽</span>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <p>Помните, я спрашивал, договорились ли вы с клиентом, что за 80 тысяч он будет с вас меньше спрашивать?</p>
+      <p>Не договорились. <strong>А вам уже легче.</strong></p>
+      <p>Вы же не сидите во время созвона и не продумываете все эти пять пунктов. Вы просто чувствуете, что 100 тысяч называть стрёмно, а 80 нормально.</p><p>Вот эту привычку автоматически снижать цену, чтобы обезопасить себя от претензий, я и называю <strong>защитной программой</strong>.</p>
+      <p>И если вас потом спросить, почему 80, у вас, скорее всего, найдётся вполне логичное объяснение. Например, что у людей сейчас денег нет.</p>
+      <figure class="price-reason" id="schema-5" aria-labelledby="pr-title">
+        <div class="pr-title" id="pr-title">Почему всё-таки 80 тысяч?</div>
+        <div class="pr-flow">
+          <div class="pr-thought">
+            <span class="pr-when">Чего вы испугались</span>
+            <div class="pr-word">«Назову сотню, а он с меня потом ещё и&nbsp;за&nbsp;продажи спросит».</div>
+          </div>
+          <svg class="pr-down" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v19m-6-6 6 6 6-6"/></svg>
+          <div class="pr-choice">
+            <div class="pr-numbers" aria-label="Вместо 100 тысяч назвали 80 тысяч рублей">
+              <del>100&thinsp;000&nbsp;₽</del>
+              <svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h29m-8-8 8 8-8 8"/></svg>
+              <b>80&thinsp;000&nbsp;₽</b>
+            </div>
+            <span class="pr-effect">Скинули 20 тысяч и выдохнули.</span>
+          </div>
+          <svg class="pr-down" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v19m-6-6 6 6 6-6"/></svg>
+          <div class="pr-thought">
+            <span class="pr-when">Как вы потом себе это объяснили</span>
+            <div class="pr-word">«Ну какие сто тысяч? У&nbsp;людей сейчас денег нет».</div>
+          </div>
+        </div>
+        <figcaption class="pr-ask">А клиент-то хоть раз сказал, что ему дорого?</figcaption>
+      </figure>
+    </section>
+
+    <section id="mistake">
+      <div class="kicker">Парадокс</div>
+      <h2>Почему сильный специалист иной раз выглядит неувереннее новичка</h2>
+      <p>Чем больше вы знаете о своей нише, тем больше видите, что может пойти не так.</p>
+      <p>Вернёмся к рекламе. Вы договорились, что приводите заявки, а менеджеры заказчика по ним звонят и продают. Заявки есть, продаж мало. Начинаете разбираться и выясняете, что по части заявок вообще никто не звонил.</p>
+      <p>Новичок, может, ещё ни разу с этим не сталкивался. А вы уже знаете, кому заказчик в первую очередь позвонит выяснять, почему реклама не работает)</p>
+      <p>И вот, чтобы в следующий раз к вам было поменьше претензий, вы решаете взять за свою работу подешевле.</p>
+      <blockquote><p>💡 А если вы возьмёте в два раза меньше, менеджеры у вашего заказчика в два раза лучше работать начнут?</p></blockquote>
+      <p>Посмотрите, как по-разному можно распорядиться одним и тем же опытом.</p>
+      <figure class="lead-call" id="schema-6" aria-labelledby="lc-question">
+        <div class="lc-flow">
+          <div class="lc-point">
+            <span class="lc-symbol" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="21" height="16" rx="3"/><path d="M3.3 6.6 12 13a1.8 1.8 0 0 0 2 0l8.7-6.4"/></svg>
+            </span>
+            <span>Заявка есть</span><i class="lc-arrow" aria-hidden="true"></i>
+          </div>
+          <div class="lc-point">
+            <span class="lc-symbol" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6.7 8.6 3.4a1.8 1.8 0 0 0-1.9-1H5.2M2.8 6c.5 8.2 9 16.8 17.1 17.3 1.5.1 2.4-.7 2.6-1.6M23 18.2v-1.3a1.9 1.9 0 0 0-1.5-1.7L18 14.1m-4.3 1.8a17 17 0 0 1-4-4M2.4 2.4l21.2 21.2"/></svg>
+            </span>
+            <span>Звонка нет</span><i class="lc-arrow" aria-hidden="true"></i>
+          </div>
+          <div class="lc-point">
+            <span class="lc-symbol" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="2.2" y="5" width="21.6" height="16" rx="3"/><path d="M2.5 10h21M6 16h4m6-3 5 5m0-5-5 5"/></svg>
+            </span>
+            <span>Продажи нет</span>
+          </div>
+        </div>
+        <div class="lc-question" id="lc-question">Кому теперь звонит заказчик?</div>
+        <div class="lc-fork" aria-hidden="true"></div>
+        <div class="lc-compare">
+          <div class="lc-case">
+            <div class="lc-answer">Вам</div>
+            <div class="lc-body"><b>Вы скинули 20 тысяч.</b>Кто звонит по заявкам и где отмечает результат, так и не обсудили.<span class="lc-then">Теперь вы объясняете, почему нет продаж.</span></div>
+            <div class="lc-money"><span>Взяли за работу</span><strong>80&thinsp;000&nbsp;₽</strong></div>
+          </div>
+          <div class="lc-case lc-clear">
+            <div class="lc-answer">Своему менеджеру</div>
+            <div class="lc-body"><b>Вы задали два вопроса.</b>Кто звонит по заявкам? Где посмотреть, чем закончился каждый звонок?<span class="lc-then">Теперь в отчёте видно, кто не перезвонил.</span></div>
+            <div class="lc-money"><span>Взяли за работу</span><strong>100&thinsp;000&nbsp;₽</strong></div>
+          </div>
+        </div>
+      </figure>
+      <p>Причём если к вам за советом придёт начинающий специалист, вы ему сами всё это прекрасно объясните.</p>
+      <p class="big"><strong>А когда дело касается ваших собственных денег, почему-то проще скинуть 20 тысяч, чем задать заказчику пару вопросов.</strong></p>
+      <p>И что делает сильный специалист, когда в очередной раз продешевил? То, к чему привык. Идёт учиться дальше.</p>
+      <p>Хотя вот эти два вопроса он и до тренинга знал.</p>
+    </section>
+    <section id="approach">
+      <div class="kicker">Мой подход</div>
+      <h2>Как я с этим работаю</h2>
+      <p>Я бы для начала спросил, что вам помешало выяснить у заказчика, кто будет звонить по заявкам.</p>
+      <p>И тут может выясниться, что вам как-то неудобно. Человек вам ещё ни копейки не заплатил, а вы уже лезете к нему в бизнес и указываете, как ему работать.</p>
+      <p>Где вы ему что-то указали? Вы даже вопрос ещё не задали. А ощущение, что вы обнаглели, уже есть.</p>
+      <p>Со стороны моя работа выглядит как обычный разговор. Я погружаю человека в состояние глубокой сосредоточенности и задаю вопросы. И постепенно он начинает видеть в своих обычных реакциях то, что сам заметить до этого не мог.</p>
+      <p>Например, вспоминает, с кем он уже так себя чувствовал и что тогда происходило, когда он задавал неудобные вопросы.</p>
+      <figure class="same-question" id="schema-7" aria-label="Пример работы с вопросом, который неловко задать заказчику">
+        <div class="sq-phase sq-before">
+          <span class="sq-pic" aria-hidden="true">
+            <svg viewBox="0 0 28 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16.5a5 5 0 0 1-2.2-9.4A5.2 5.2 0 0 1 14 3.8a5.2 5.2 0 0 1 8.3 3.3 5.1 5.1 0 0 1-2.6 9.5h-3.2a5 5 0 0 1-7.5 0z"/><circle cx="6" cy="20" r="1.45"/><circle cx="2.4" cy="23" r=".9" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <div class="sq-label">На прошлом созвоне · про себя</div>
+          <div class="sq-line">«Кто у вас будет звонить по заявкам?»</div>
+          <div class="sq-copy">Хотели спросить, но промолчали. Вдруг заказчик решит, что вы лезете не в своё дело?</div>
+          <svg class="sq-arrow" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.5v13m-5-5 5 5 5-5"/></svg>
+        </div>
+        <div class="sq-phase sq-session">
+          <span class="sq-pic"><img src="img/author.webp" alt="Сергей"></span>
+          <div class="sq-label">На сессии я спрашиваю</div>
+          <div class="sq-line">«А с кем вам уже было так же неловко? Что происходило, когда вы всё-таки задавали вопрос?»</div>
+          <div class="sq-copy">Разбираемся, почему вы ещё ничего не спросили, а уже чувствуете себя виноватым.</div>
+          <svg class="sq-arrow" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.5v13m-5-5 5 5 5-5"/></svg>
+        </div>
+        <div class="sq-phase sq-after">
+          <span class="sq-pic" aria-hidden="true">
+            <svg viewBox="0 0 28 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h14a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H12l-6 4v-4.1A4 4 0 0 1 3 14V7a4 4 0 0 1 4-4z"/><path d="M9 8.6h10M9 12.5h6"/></svg>
+          </span>
+          <div class="sq-label">На следующем созвоне · вслух</div>
+          <div class="sq-line">«Кто у вас будет звонить по заявкам?»</div>
+          <div class="sq-copy">Проверяем, получилось ли спокойно задать вопрос, дождаться ответа и назвать свою цену.</div>
+        </div>
+        <figcaption class="sq-lesson">Вопрос тот же. Только теперь его услышал заказчик.</figcaption>
+      </figure>
+      <p>Подсознание ведь не враг. Оно работает на человека, просто иногда перестраховывается. Может быть, с тем человеком действительно стоило лишний раз промолчать.</p><p>А сейчас перед вами заказчик, которому самому выгодно, чтобы по его заявкам кто-то звонил. И вот эту привычку заранее чувствовать себя виноватым за вполне нормальный вопрос мы с человеком и меняем.</p>
+      <p>Как мы с ним проверяем результат? Ещё на диагностике я обычно спрашиваю человека, как бы он поступил в той же ситуации, если бы чувствовал себя абсолютно уверенно.</p>
+      <p>Допустим, спокойно выяснил бы, кто за что отвечает, и назвал бы свою цену. Вот это и проверим между сессиями, когда у него будет следующий созвон с заказчиком.</p>
+    </section>
+    <section id="five">
+      <div class="kicker">🧩 Узнаёте себя?</div>
+      <h2>Пять программ, которые я чаще всего нахожу у клиентов</h2>
+      <p>Со стороны всё выглядит одинаково. Хотели взять 100 тысяч, взяли 80. А вот зачем вы скинули эти 20 тысяч, тут уже у каждого своё.</p>
+      <div class="steps">
+        <div class="step"><div class="step-body"><div class="n">1</div><div>
+          <h3>«С меня сильно спросят»</h3>
+          <p>Кажется, что если возьмёте много, то и клиент будет требовать в разы больше. Поэтому вы называете меньше, чтобы и спрос был меньше.</p>
+          <p>Это как раз наш пример с рекламой. Взяли меньше, а в итоге отвечаете ещё и за то, как у заказчика работает отдел продаж.</p>
+        </div></div></div>
+        <div class="step"><div class="step-body"><div class="n">2</div><div>
+          <h3>«А я на самом деле не такой хороший спец»</h3>
+          <p>Клиенты довольны и хвалят, а внутри сидит мысль, что стоит вам взять дорого, как все сразу увидят, что вы за специалист на самом деле.</p>
+          <p>Причём клиентов, которые вас хвалят, с каждым годом всё больше. А цена почему-то так и осталась на уровне новичка.</p>
+        </div></div></div>
+        <div class="step"><div class="step-body"><div class="n">3</div><div>
+          <h3>«Если не понравится, меня отвергнут»</h3>
+          <p>Страшно, что клиент останется недоволен, расскажет другим и от вас все отвернутся.</p>
+          <p>И вы заранее ставите такую цену, чтобы, даже если результат получится так себе, клиенту было грех жаловаться.</p>
+        </div></div></div>
+        <div class="step"><div class="step-body"><div class="n">4</div><div>
+          <h3>«Он выше меня»</h3>
+          <p>С незнакомыми людьми вы чувствуете себя как будто меньше, ниже по статусу. Иррациональное такое чувство, вопреки логике. А клиент почти всегда незнакомый.</p>
+          <p>И просить у того, кто «выше», много денег кажется наглостью. Потом познакомились поближе, поработали, вроде нормальный мужик. А цену вы ему уже назвали)</p>
+        </div></div></div>
+        <div class="step"><div class="step-body"><div class="n">5</div><div>
+          <h3>«Скажу поменьше, расположу к себе клиента»</h3>
+          <p>Вам хочется сделать человеку приятное. Собирались взять с него 100 тысяч, а сказали 80. Думаете, он это оценит.</p>
+          <p><strong>А он откуда знает, что вы ему сделали приятное?</strong></p>
+          <p>Он же про 100 тысяч вообще ничего не слышал. Для него ваша работа как стоила 80 тысяч, так и стоит.</p>
+        </div></div></div>
+      </div>
+      <div class="callout">
+        <p>Может быть, вы узнали себя сразу в нескольких пунктах. Такое тоже бывает. Попробуйте вспомнить, с кем именно вам было тяжело говорить о деньгах, а с кем вообще никаких проблем.</p>
+        <p>Иногда разница очень интересная. Как, например, у Ветто.</p>
+      </div>
+    </section>
+    <section id="case">
+      <div class="kicker">📂 История клиента</div>
+      <h2>Почему тренер по голосу стал избегать созвонов с клиентами</h2>
+      <div class="story">
+        <div class="who"><img src="img/vetto.webp" alt="Ветто Апрелев, тренер по голосу"><div><b>Ветто Апрелев</b><span>тренер по голосу</span></div></div>
+        <dl>
+          <dt>С чем пришёл</dt>
+          <dd>
+            <p>У Ветто своя обучающая программа. Он рассказывал, что свои услуги за 120–160 тысяч рублей продавал спокойно. А когда на некоторые из них поднял цену ещё выше, его буквально парализовало.</p>
+            <p>Начал переносить созвоны, находить отговорки. То не выспался, то ещё что-то.</p>
+            <p>Причём когда они с партнёром делали общий проект, Ветто мог запросто написать пост и предложить их услуги. А когда надо было продать свою программу по новой цене, ему даже пост написать было тяжело.</p>
+          </dd>
+          <dt>С чем работали</dt>
+          <dd>
+            <p>Сам Ветто был уверен, что просто не стоит таких денег. Когда стали разбираться, выяснилось, насколько для него болезненно, если его отвергают.</p>
+            <p>В том числе с этим страхом мы и работали.</p>
+          </dd>
+          <dt>Что изменилось</dt>
+          <dd>
+            <p>По словам Ветто, ему стало гораздо легче разговаривать с клиентами. Он уже не так уставал от созвонов.</p>
+            <p>А ещё он сел, посмотрел, что вообще даёт людям на своей программе, и прикинул, сколько всё это стоит. У него получилось, что одни только бонусы стоят больше, чем он берёт за всю программу)</p>
+            <p>За день он её доработал. А потом у него было четыре созвона подряд, четыре продажи. В сумме, по его словам, он заработал 800 тысяч рублей.</p>
+          </dd>
+        </dl>
+      </div>
+      <figure class="vetto-result" id="schema-8" aria-label="Результаты Ветто Апрелева по его рассказу в интервью">
+        <div class="vr-period">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="4.6" width="18.4" height="16.5" rx="3"/><path d="M7.5 2.5v4.2m9-4.2v4.2M3 9.4h18M8 15l2.4 2.4 5-5"/></svg>
+          <span>Мы с Ветто работали <strong>два месяца</strong></span>
+        </div>
+        <div class="vr-change">
+          <div class="vr-side"><b>Раньше</b>Ветто искал повод перенести созвон.</div>
+          <span class="vr-switch" aria-hidden="true"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h16m-7-7 7 7-7 7"/></svg></span>
+          <div class="vr-side"><b>Потом</b>Ему стало легче говорить с клиентами. Он меньше уставал от созвонов.</div>
+        </div>
+        <div class="vr-series">
+          <div class="vr-series-title" id="vr-title">Четыре созвона подряд</div>
+          <ol class="vr-calls" aria-labelledby="vr-title">
+            <li><span>1-й созвон</span>
+              <span class="vr-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5.2 5.2 10-11"/></svg></span>
+              <b>Продажа</b>
+            </li>
+            <li><span>2-й созвон</span>
+              <span class="vr-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5.2 5.2 10-11"/></svg></span>
+              <b>Продажа</b>
+            </li>
+            <li><span>3-й созвон</span>
+              <span class="vr-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5.2 5.2 10-11"/></svg></span>
+              <b>Продажа</b>
+            </li>
+            <li><span>4-й созвон</span>
+              <span class="vr-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5.2 5.2 10-11"/></svg></span>
+              <b>Продажа</b>
+            </li>
+          </ol>
+        </div>
+        <figcaption class="vr-total">
+          <span>Сумма четырёх продаж<small>По словам Ветто</small></span>
+          <strong>800&thinsp;000&nbsp;₽</strong>
+        </figcaption>
+      </figure>
+      <p>И обратите внимание на одну деталь. Раньше он придумывал, как бы этот созвон перенести. А тут уже прямо на созвоне думал, как бы ему ещё улучшить свою программу.</p>
+      <a class="go" href="https://youtu.be/7rgabe9OAI0" target="_blank" rel="noopener noreferrer">👉 Посмотреть интервью с Ветто</a>
+    </section>
+
+    <section id="check">
+      <div class="kicker">📝 Три вопроса</div>
+      <h2>А сколько вы в итоге взяли за работу?</h2>
+      <p>Вспомните последний разговор с клиентом, после которого вы подумали, что продешевили. Если договаривались в переписке, ещё проще. Откройте её и посмотрите, что вы там написали.</p>
+      <ol class="questions">
+        <li>Сколько вы собирались взять за эту работу до разговора с клиентом?</li>
+        <li>Какую сумму вы в итоге ему назвали?</li>
+        <li>А если бы вы в том разговоре чувствовали себя абсолютно уверенно, сколько бы попросили за тот же объём работы?</li>
+      </ol>
+      <p>Допустим, сначала вы хотели 100 тысяч, а в разговоре выяснилось, что часть работы клиент сделает сам. За то, что осталось, вы и сейчас спокойно взяли бы 80. Ну и замечательно.</p>
+      <p>А если работы меньше не стало и при ответе на третий вопрос у вас опять получилось 100, вспомните, что такого сказал или написал клиент, после чего вы ему скинули 20 тысяч.</p>
+      <blockquote><p>💡 Вполне возможно, что он просто поинтересовался, сколько стоит ваша работа.</p></blockquote>
+      <p>Вот так, на мой взгляд, и нельзя называть цену. Самому решить за клиента, что для него дорого, самому с собой поторговаться и сообщить ему только результат этих переговоров.</p>
+    </section>
+
+    <section id="next">
+      <div class="kicker">🤝 Если узнали себя</div>
+      <h2>А если вы всё это и так про себя знаете?</h2>
+      <p>Вполне возможно, что вы прочитали эти пять пунктов и уже прекрасно понимаете, чего именно вы боитесь. А может быть, вы и до этой статьи об этом знали.</p>
+      <p>Ну и как вам это знание помогло?</p>
+      <p>Когда в следующий раз клиент спрашивает, сколько стоит ваша работа, вы вспоминаете, что боитесь отвержения, и тут же перестаёте его бояться?</p>
+      <p><strong>Вот с этой разницей между тем, что человек про себя понимает, и тем, как он на самом деле реагирует, я и работаю.</strong></p>
+      <div class="cta">
+        <h2>Приходите на бесплатную диагностику</h2>
+        <p>Это 30–40 минут разговора про вашу конкретную ситуацию. Можно прямо с той перепиской, которую вы сейчас открыли. Имена и личные данные мне не нужны.</p>
+        <p>А можете вообще ничего не искать. Помните то самое «фух», когда клиент отменил созвон? Можно с этого и начать.</p>
+        <p>Разберём, в какой момент вам стало не по себе, чего вы тогда опасались и откуда у вас такая реакция. Вы сами скажете, как хотели бы вести себя в таком разговоре. Вместе определим, по каким признакам вы поймёте, что у вас это получается.</p>
+        <p>Если увижу, что могу вам помочь, расскажу, как предлагаю с этим поработать на личных сессиях. А дальше вы сами решите, работать со мной или нет. Уговаривать я не буду.</p>
+        <p><strong>Напишите мне в Telegram слово «ДИАГНОСТИКА»</strong>, и мы договоримся, когда созвониться.</p>
+        <a class="button" href="https://t.me/SergeyDementiev?text=%D0%94%D0%98%D0%90%D0%93%D0%9D%D0%9E%D0%A1%D0%A2%D0%98%D0%9A%D0%90" target="_blank" rel="noopener noreferrer">Написать Сергею в Telegram</a>
+      </div>
+      <div class="after">
+        <p>Если пока просто хотите почитать, о чём я пишу, вот <a href="https://t.me/dementev_sergey" target="_blank" rel="noopener noreferrer">мой Telegram-канал</a>.</p>
+      </div>
+    </section>
+  </article>
+
+  <footer>© 2026 Сергей Дементьев, бизнес-психолог</footer>
+</main>
+
+<script>
+  const root=document.documentElement,themeBtn=document.getElementById('themeBtn');
+  try{const saved=localStorage.getItem('lm-theme');if(saved){root.dataset.theme=saved}}catch(e){}
+  const icon=()=>{const dark=root.dataset.theme==='dark';themeBtn.textContent=dark?'☀':'☾';themeBtn.setAttribute('aria-label',dark?'Светлая тема':'Тёмная тема')};icon();
+  themeBtn.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';icon();try{localStorage.setItem('lm-theme',root.dataset.theme)}catch(e){}});
+
+  const bar=document.getElementById('progress');
+  const update=()=>{const h=root.scrollHeight-innerHeight;bar.style.width=Math.max(0,Math.min(100,h>0?scrollY/h*100:0))+'%'};update();addEventListener('scroll',update,{passive:true});addEventListener('resize',update);
+</script>
+</body>
+</html>
